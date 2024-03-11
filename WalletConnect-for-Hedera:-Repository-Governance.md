@@ -24,24 +24,16 @@ The official [Hedera Hashgraph Contributing Guidelines](https://github.com/hashg
 
 ### Roles
 
-**Hgraph - Core maintainer**
+**Maintainers**
 
-*   Primary developer and maintainer, providing support and service to the repository.
-*   Approve pull requests.
+*   Wallet providers, Swirlds Labs and Hgraph
+*   Providing support and service to the repository.
+*   Approve pull requests (Hgraph will publish to NPM)
 
-**Wallet Providers - Working Group**
+**Contributors**
 
-*   Users of the library, contributing to standards, potential changes/updates and governance.
-*   Approve pull requests.
-
-**dApps and Other Developers - Broader Ecosystem**
-
-*   Users and contributors to the repository.
+*   Community members and projects who contribute to the WalletConnect for Hedera repository.
 *   Fork and submit pull requests.
-
-**Hedera and Swirlds Labs - Admin**
-
-*   Repository host.
 
 ### Contribution guidelines
 
