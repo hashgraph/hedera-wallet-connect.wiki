@@ -39,24 +39,17 @@ The official [Hedera Hashgraph Contributing Guidelines](https://github.com/hashg
 
 Contributions to this repository follow the official [Hedera Hashgraph Contributing Guidelines](https://github.com/hashgraph/.github/blob/main/CONTRIBUTING.md). We have highlighted a few key areas relevant to submitting updates to the WalletConnect for Hedera repo.
 
-*   [Issue types](https://github.com/hashgraph/.github/blob/main/CONTRIBUTING.md#issue-types):
-
-  *   Bug, documentation or enhancement
-  *   If the update is sufficiently large, complex or requires coordination among multiple Hedera projects (a breaking change), it should first go through the HIP process ([HIP-820](https://hips.hedera.com/hip/hip-820))
-
-*   [Issue lifecycle](https://github.com/hashgraph/.github/blob/main/CONTRIBUTING.md#issue-types):
-
-  *   Submit a ticket to start the discussion
-  *   Consider if it is a “breaking” or “non-breaking” change
-
-*   [Pull requests](https://hips.hedera.com/hip/hip-820)
-*   [PR lifecycle](https://hips.hedera.com/hip/hip-820):
-
-  *   How to submit your update
-
-*   [Releases](https://hips.hedera.com/hip/hip-820):
-
-  *   Hedera uses semantic versioning for releases
+* [Issue types](https://github.com/hashgraph/.github/blob/main/CONTRIBUTING.md#issue-types):
+  * Bug, documentation or enhancement
+  * If the update is sufficiently large, complex or requires coordination among multiple Hedera projects (a breaking change), it should first go through the HIP process ([HIP-820](https://hips.hedera.com/hip/hip-820))
+* [Issue lifecycle](https://github.com/hashgraph/.github/blob/main/CONTRIBUTING.md#issue-types):
+  * Submit a ticket to start the discussion
+  * Consider if it is a “breaking” or “non-breaking” change
+* [Pull requests](https://hips.hedera.com/hip/hip-820)
+* [PR lifecycle](https://hips.hedera.com/hip/hip-820):
+  * How to submit your update
+* [Releases](https://hips.hedera.com/hip/hip-820):
+  * Hedera uses semantic versioning for releases
 
 ### Community Engagement
 
