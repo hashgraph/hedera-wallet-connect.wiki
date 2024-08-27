@@ -1,6 +1,3 @@
-**WalletConnect Working Group | Meeting 🔄**
-============================================
-
 **Details**
 -----------
 
